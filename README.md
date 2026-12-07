@@ -4,7 +4,7 @@
 
 ---
 
-<h1 align="center">DATA & CYBERSECURITY PORTFOLIO</h1>
+<h1 align="center">DATA ENGINEERING & ANALYTICS PORTFOLIO</h1>
 
 ###
 
@@ -14,7 +14,7 @@
 
 <p align="left">
   Personal portfolio and case study built with semantic HTML, modern CSS and vanilla JavaScript.<br><br>
-  The project presents my work in Data Engineering, Analytics, BI, Data Operations and Cybersecurity. It documents selected projects, professional experience and current studies at Senac.<br><br>
+  The project presents my work in Data Engineering, Analytics, BI and Data Operations. It documents selected projects, professional experience and current studies in cloud and data infrastructure.<br><br>
   The interface uses a graphite cyberpunk visual system with restrained cyan and violet accents. The opening uses my LinkedIn banner and avatar. My original photo appears in the final contact section.<br><br>
   The goal is to keep the site fast, readable and easy to deploy without frameworks or runtime dependencies.
 </p>
@@ -28,7 +28,7 @@
 - 12+ years of professional experience
 - 10+ public projects on GitHub
 - 1 year and 2 months at CEPA Mobility Brazil after the transition to data
-- Data Engineering training at Escola DNC and current Cybersecurity studies at Senac
+- Data Engineering training at Escola DNC; cloud and data infrastructure studies at Senac
 
 ###
 
@@ -37,6 +37,14 @@
 ###
 
 <div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="Pandas logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker logo" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5 logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3 logo" />
@@ -67,15 +75,15 @@
 
 ```text
 portfolio-pedro/
-├── assets/
-│   ├── linkedin-banner.jpg
-│   ├── pedro-ferreira.jpg
-│   ├── profile-avatar.png
-│   └── portfolio-banner.png
-├── .gitignore
-├── index.html
-├── script.js
-└── styles.css
++-- assets/
+|   +-- linkedin-banner.jpg
+|   +-- pedro-ferreira.jpg
+|   +-- profile-avatar.png
+|   +-- portfolio-banner.png
++-- .gitignore
++-- index.html
++-- script.js
++-- styles.css
 ```
 
 ###
@@ -114,4 +122,3 @@ Open `http://localhost:4173` from the project directory.
   <a href="https://github.com/DATAdotPDF">GitHub</a> ·
   <a href="https://api.whatsapp.com/send/?phone=5521964094297&text&type=phone_number&app_absent=0">WhatsApp</a>
 </p>
-
